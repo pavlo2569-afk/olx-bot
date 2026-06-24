@@ -3,7 +3,7 @@ import json
 import time
 from bs4 import BeautifulSoup
 
-TOKEN = "ТВОЙ_НОВЫЙ_ТОКЕН"
+TOKEN = "8490098533:AAEjJaqqTuJIY-3vJBd5qAqKrFVY22VIwZA"
 CHAT_ID = "@h0w1ux"
 
 URLS = [
